@@ -1,0 +1,30 @@
+What is the capital of France?
+Paris
+London
+Berlin
+Madrid
+A
+Which data type is used to store characters in C?
+int
+char
+float
+double
+B
+Which of the following is not a programming language?
+Python
+C++
+HTML
+Java
+C
+Which is the longest river in India?
+Godavari
+Brahmaputra
+Ganga
+Narmada
+C
+Which is the deepest ocean of the world (average depth)?
+Atlantic Ocean
+Pacific Ocean
+Indian Ocean
+Arctic Ocean
+B

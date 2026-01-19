@@ -1,0 +1,4 @@
+Ok 0
+Akash 50
+User_1 50
+user1 40
